@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- header -->
+
+<header>
+    <div class="page-heading">
+        <div class="font1">
+        <i class="fa-solid fa-graduation-cap"></i> 
+        </div>
+        <div id="main-heading">
+          <h1>Student Management System</h1>
+          <br>
+          <h4>Manage student registrations and records efficiently</h4>
+          <br>
+          <div class="topics">
+          <a>Dashboard</a>
+          <a>Students</a>
+          <a>Courses</a>
+          <a>Reports</a>
+          <a>Settings</a>
+          </div>
+         </div>
+    </div>
+</header>
+
+     <!-- body-->
+
+<div class="body">
+
+    <!-- box1 -->
+    
+    <div class="box1">
+
+        <div id="stu-head">
+            <h2>Add New Student</h2>
+            <hr class="box1-line">
+        </div>
+
+        <br>
+
+     <form>
+
+        <div id="stu-det">
+            <h3>Student ID*</h3>
+            <input type="text"/>
+
+            <br><br>
+
+            <h3>Full Name*</h3>
+            <input type="text"/>
+            
+            <br><br>
+
+            <h3>Email Address*</h3>
+            <input type="email"/>
+            
+            <br><br>
+
+            <h3>Phone number*</h3>
+            <input type="number"/>
+
+            <br><br>
+
+            <h3>Date of Birth*</h3>
+            <input type="date"/>
+
+            <br><br>
+
+            <h3>Gender*</h3>
+            <input type="radio" name="gender" value="Male">Male
+            <input type="radio" name="gender" value="Female">Female
+            <input type="radio" name="gender" value="Other">Other
+            
+            <br><br>
+
+            <h3>Select Course*</h3>
+            <select name="Course" id="Course">
+                <option>--choose a Course--</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Business Administration">Business Administration</option>
+                <option value="Engineering">Engineering</option>
+                <option value="Medicine">Medicine</option>
+                <option value="Arts & Humanities">Arts & Humanities</option>
+            </select>
+
+            <br><br>
+
+            <h3>Academic Year*</h3>
+            <input type="number" placeholder="1-4"/>
+
+            <br><br>
+
+            <h3>Additional Services</h3>
+            <input type="checkbox"/>Hostel
+            <input type="checkbox"/>Transport
+            <input type="checkbox"/>Library
+
+            <br><br>
+
+            <button id="btn1">Register Student</button>
+            <button id="btn2">Clear Form</button>
+        </div>
+
+      </form>
+    </div>
+    
+
+    <!-- box2 -->
+
+    <div class="box2">
+
+        <div id="tab-head">
+            <h2>Registered Students</h2>
+            <hr class="box2-line">
+        </div>
+
+        <br>
+
+        <div class="nav-bar">
+            <div class="nav-search">
+                <div class="font2">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+                <p>Search Students...</p>
+            </div>
+            <p>Total:15 Students</p>
+        </div>
+
+        <div class="table">
+
+            <table>
+
+                  <thead>
+
+                  <tr>
+                    <th>ID</th>
+                    <th >Name</th>
+                    <th>Course</th>
+                    <th colspan="1">Year</th>
+                    <th>Email</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+
+                  </thead>
+            
+                
+                <br>
+
+                    <tbody>
+
+                <tr>
+                    <td>STU202501</td>
+                    <td>Beast</td>
+                    <td>Computer Science</td>
+                    <td>3</td>
+                    <td>beast@gmail.com</td>
+                    <td><span class="status-active">Active</span></td>
+                    <td>
+                        <button class="edit-btn">Edit</button>
+                        <button class="del-btn">Delete</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>STU202502</td>
+                    <td>Speed</td>
+                    <td>Business Admin</td>
+                    <td>4</td>
+                    <td>speed@gmail.com</td>
+                    <td><span class="status-active">Active</span></td>
+                    <td>
+                        <button class="edit-btn">Edit</button>
+                        <button class="del-btn">Delete</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>STU202503</td>
+                    <td>Logan paul</td>
+                    <td>Engineering</td>
+                    <td>3</td>
+                    <td>loganpaul@gmail.com</td>
+                    <td><span class="status-pending">Pending</span></td>
+                    <td>
+                        <button class="edit-btn">Edit</button>
+                        <button class="del-btn">Delete</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>STU202504</td>
+                    <td>khabib</td>
+                    <td>Medicine</td>
+                    <td>2</td>
+                    <td>khabib@gmail.com</td>
+                    <td><span class="status-active">Active</span></td>
+                    <td>
+                        <button class="edit-btn">Edit</button>
+                        <button class="del-btn">Delete</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>STU2025005</td>
+                    <td>Carry Minati</td>
+                    <td>Arts & Humanities</td>
+                    <td>1</td>
+                    <td>carryminati@hotmail.com</td>
+                    <td><span class="status-inactive">Inactive</span></td>
+                    <td>
+                        <button class="edit-btn">Edit</button>
+                        <button class="del-btn">Delete</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>STU2025006</td>
+                    <td>Jonathan</td>
+                    <td>Computer Science</td>
+                    <td>3</td>
+                    <td>jonathan@gmail.com</td>
+                    <td><span class="status-active">Active</span></td>
+                    <td>
+                        <button class="edit-btn">Edit</button>
+                        <button class="del-btn">Delete</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>STU2025007</td>
+                    <td>Kai Cenat</td>
+                    <td>Business Admin</td>
+                    <td>2</td>
+                    <td>kai@gmail.com</td>
+                    <td><span class="status-pending">Pending</span></td>
+                    <td>
+                        <button class="edit-btn">Edit</button>
+                        <button class="del-btn">Delete</button>
+                    </td>
+                </tr>
+
+                </tbody>
+            
+            </table>
+        </div>
+
+        <div class="page-btns">
+            <button class="page-btn">« Prevoius</button>
+            <button class="page-btn">1</button>
+            <button class="page-btn">2</button>
+            <button class="page-btn">3</button>
+            <button class="page-btn">Next »</button>
+        </div>
+
+    </div>
+
+</div>
+
+     <!-- footer -->
+
+<footer>
+    <div class="foot-panel">
+
+        <div class="foot-box1">
+            <ul>
+            <h3 class="foot-heading">About us</h3>
+            <p class="foot-text">
+                Student Management System helps 
+                educational institutions manage
+                their student data efficiently and 
+                securely.
+            </p>
+            <br>
+            <div class="icons">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-x-twitter"></i>
+            <i class="fa-brands fa-linkedin"></i>
+            <i class="fa-brands fa-instagram"></i>
+            </div>
+            </ul>
+        </div>
+
+        <div class="foot-box2">
+            <ul>
+            <h3 class="foot-heading">Quick Links</h3>
+            <br>
+            <a>Home</a>
+            <a>Student Portal</a>
+            <a>Faculty Portal</a>
+            <a>Admissions</a>
+            <a>Contact Us</a>
+            </ul>
+        </div>
+
+        <div class="foot-box3">
+            <ul>
+            <h3 class="foot-heading">Resources</h3>
+            <br>
+            <a>Documentation</a>
+            <a>Help Center</a>
+            <a>API Reference</a>
+            <a>Privacy Policy</a>
+            <a>Terma of Service</a>
+            </ul>
+        </div>
+        
+
+        <div class="foot-box4">
+            <ul>
+            <h3 class="foot-heading">Contact Info</h3>
+            <br>
+            <a>info@studentms.edu</a>
+            <a>+91 (555) 123-4567</a>
+            <a>123 Education Street</a>
+            <a>University Campus</a>
+            <a>www.studentms.edu</a>
+            </ul>
+        </div>
+    </div>
+
+    <div class="copyright">
+        © 2024 Student Management System. All Rights Reserved.
+    </div>
+</footer>
+</body>
+</html>
